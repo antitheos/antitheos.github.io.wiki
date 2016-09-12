@@ -1,5 +1,3 @@
-## Progress - Week of 27 Aug 2016
-
 The first step was extracting key quotes from each interview. The quotes were extracted as saved in a single text file for analysis. Quotes were identified by searching for keywords related to
 * time
 * location
