@@ -32,3 +32,4 @@ For the visual the map was created using:
 In this initial version data for 2 participants was mapped and we used a marker to indicate location.  Each of the participants was given a different color and specific symbols were used for the different places.
 
 
+![](https://github.com/antitheos/antitheos.github.io/blob/master/HistoryMovesBrooklyn/screenshots/2016-08-29.jpg)
